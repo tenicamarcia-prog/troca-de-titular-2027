@@ -636,7 +636,7 @@
       <a href="#ch11">SLAs</a>
       <a href="#simulador">Simulador</a>
     </nav>
-    <a href="#quiz" class="topbar-cta">Quiz &amp; Prova</a>
+    <a href="#prova" class="topbar-cta">Prova CS</a>
   </header>
 
   <!-- Hero Cinematográfico -->
@@ -713,7 +713,7 @@
                           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
                         </div>
                         <div>
-                          <div class="widget-label">Simulador &amp; Quiz</div>
+                          <div class="widget-label">Simulador &amp; Prova</div>
                           <div class="widget-sub">Prova Argumentativa</div>
                         </div>
                       </div>
@@ -772,7 +772,7 @@
           <a href="#ch1" class="btn btn-primary">Regras Inegociáveis</a>
           <a href="#ch4" class="btn btn-secondary">Gestão no Neutral</a>
           <a href="#simulador" class="btn btn-secondary">Simulador N1</a>
-          <a href="#quiz" class="btn btn-secondary">Quiz &amp; Prova CS</a>
+          <a href="#prova" class="btn btn-secondary">Prova CS</a>
         </div>
         <div class="quick-stats-grid">
           <div class="stat-card">
@@ -784,8 +784,8 @@
             <div class="stat-label">Cenários operacionais passo a passo</div>
           </div>
           <div class="stat-card">
-            <div class="stat-number">Quiz + Prova</div>
-            <div class="stat-label">10 questões e prova argumentativa CS</div>
+            <div class="stat-number">Prova CS</div>
+            <div class="stat-label">Prova argumentativa oficial do Centro de Soluções</div>
           </div>
         </div>
       </div>
@@ -832,7 +832,6 @@
       <a class="ud-nav-pill" href="#ch11">11. SLAs</a>
       <a class="ud-nav-pill" href="#ch12">12. VLANs</a>
       <a class="ud-nav-pill" href="#simulador">Simulador</a>
-      <a class="ud-nav-pill" href="#quiz">Quiz</a>
       <a class="ud-nav-pill" href="#prova">Prova CS</a>
     </div>
 
@@ -1647,22 +1646,7 @@ Verificar toda a instalação do cliente e cabear os equipamentos:
 
 
     <!-- QUIZ INTERATIVO -->
-    <section class="quiz-section" id="quiz">
-      <div class="cap-header">
-        <span class="cap-badge"><i data-lucide="help-circle" class="icon-moving-wiggle"></i> Validação Operacional</span>
-        <h2 class="cap-title">Quiz de Fixação: Troca de Titularidade &amp; Adesões</h2>
-      </div>
-
-      <div class="secao">
-        <p>
-          Responda às 10 questões práticas baseadas nas wikis e manuais da Ateky. Ao acertar 70% ou mais, comemore sua certificação operacional com chuva de confetes!
-        </p>
-
-        <div id="quiz-container">
-          <!-- Carregado via script.js -->
-        </div>
-      </div>
-    </section>
+    
 
 
     <!-- PROVA ARGUMENTATIVA -->
@@ -1786,7 +1770,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initScrollProgressAndBackToTop();
   // handled by initCinematicHero
   initInteractiveSimulator();
-  initInteractiveQuiz();
+  // quiz removed per user request
   initProofAccordion();
 });
 
@@ -2316,7 +2300,7 @@ function initInteractiveQuiz() {
     const reBtn = document.getElementById("btn-reiniciar-quiz");
     if (reBtn) {
       reBtn.addEventListener("click", () => {
-        initInteractiveQuiz();
+        // quiz removed per user request
       });
     }
 
